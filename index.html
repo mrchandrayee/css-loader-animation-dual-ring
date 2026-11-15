@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0e">
+  <title>CSS Loader Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>CSS Loader Animation</h1>
+    <section class="preview" aria-label="CSS dual ring loader preview">
+      <div class="loader" role="status" aria-label="Loading">
+        <span class="visually-hidden">Loading…</span>
+      </div>
+    </section>
+    <section class="controls">
+      <div class="control-row">
+        <label for="speed">Animation speed</label>
+        <select id="speed">
+          <option value="1">Normal</option>
+          <option value="1.5">Slow</option>
+          <option value="0.55">Fast</option>
+        </select>
+      </div>
+      <button id="toggle" type="button">Pause animation</button>
+      <button id="copy" type="button">Copy CSS</button>
+      <p id="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
